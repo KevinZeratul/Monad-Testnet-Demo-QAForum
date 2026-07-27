@@ -1,0 +1,33 @@
+{
+   "background": {
+      "service_worker": "iirpa/service_worker.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "iirpa/content.js", "iirpa/contentscript.js", "iirpa/common.js", "iirpa/datacollection.js", "iirpa/webselect.js" ],
+      "match_about_blank": true,
+      "matches": [ "http://*/*", "https://*/*", "ftp://*/*", "file://*/*" ],
+      "run_at": "document_start"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self' ; object-src 'self'; font-src 'self' https://fonts.gstatic.com/ https://res-1.cdn.office.net/;"
+   },
+   "description": "实在RPA网页自动化插件",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icons/indeed-128x128.png",
+      "16": "icons/indeed-16x16.png",
+      "32": "icons/indeed-32x32.png",
+      "48": "icons/indeed-48x48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAme2hdLlrTv62nf3CTBPTG8KFAM+yhDN2TJDGknF83rRAn9d6CJUVqxPf2uofVebo0/6/ch3KJS68PyFYs2ot6QnlN20ZQKd3VOwOEPWUyWh0ETwaVBmQUJQVqa4FFDqwHAof6IUcba0P49PKyPEmnHGHs1o5V90t5bB2nnL0FwP+lSQj73di39ynQ8cENP/Ui7gTKnhkAHXWZU2ljz/6ZYs4yGfhng21TLf/d//Xi3JYb8Irv/IkzkT9J15BRgySNfu6vG6bkDl5JR8tJ3dJcKVMY3jTmSWpOcz/fZNyRk6eB2JXe2m1b51Mua3853SISHpoozzSBAgm9mOO8D8AmwIDAQAB",
+   "manifest_version": 3,
+   "name": "实在RPA-V3",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "iirpa/options.html"
+   },
+   "permissions": [ "storage", "cookies", "management", "tabs", "debugger", "nativeMessaging", "webNavigation", "downloads", "scripting", "activeTab" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.0.0.9"
+}

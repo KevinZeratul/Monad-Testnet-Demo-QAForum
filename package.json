@@ -1,0 +1,21 @@
+{
+  "name": "monad-qa-forum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:monad": "hardhat run scripts/deploy.js --network monadTestnet",
+    "check:monad": "hardhat run scripts/check-network.js --network monadTestnet",
+    "check:deployment": "hardhat run scripts/check-deployment.js --network monadTestnet",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.7",
+    "hardhat": "^3.11.1"
+  }
+}
